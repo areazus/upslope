@@ -1,0 +1,3 @@
+The models in this folder (every .mesh file) are by vinish.dev (https://vinish.dev/free-3d-models/), changed for Upslope.
+They are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), not the noncommercial licence of the rest of this repo.
+Their names and what was changed are in ../credits.txt, which the app shows on its Credits page.

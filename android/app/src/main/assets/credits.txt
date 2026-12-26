@@ -1,0 +1,21 @@
+# 3D models
+By vinish.dev, https://vinish.dev/free-3d-models/, under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+A-Frame Cabin, Acacia Tree, Apple Tree, Banana Plant, Red Barn, Beach House, Birch Tree, Bracken Fern, Coconut Palm, Dead Tree, Desert Mesa, Dry Grass, Fallen Log, Fan Palm, Fern, Flowering Shrub, Granite Boulder, Hydrangea Bush, Lavender, Log Cabin, Meadow Patch, Monstera, Mossy Boulders, Oak Tree, Pine Tree, Poppies, Red and White Lighthouse, Natural Rock Arch, Round Hay Bale, Round Bush, Rowboat, Saguaro Cactus, Grain Silo, Snowy Rocks, Snowy Spruce, Stone Cottage, Sword Fern, Tall Grass, Tree Stump, Wildflower Patch.
+Changed for Upslope: fewer triangles, smaller pictures, merged by material, and freed of the soil under some plants.
+
+# Map of Seth Low Park
+Map data © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+The trail file inside the app is made from that data. It is under the same licence, the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/, and anyone may have it under those terms.
+Trees: NYC Parks, Forestry Tree Points, as of December 2026, via NYC Open Data, https://data.cityofnewyork.us/d/hn5i-inap. Changed: only the trees around the park, placed on its map.
+Ground heights: U.S. Geological Survey, 3D Elevation Program.
+
+# Video workouts
+The videos are by Sunny Health & Fitness and play in YouTube's own player. The levels and the incline are ours. Sunny Health & Fitness and YouTube have no part in this app.
+
+# The controller
+Built with the FitPro 1 protocol notes of STRIDE, copyright 2026 The Idea Works, https://github.com/keranm/strideApp, under the Apache License 2.0.
+
+# Upslope
+Required Notice: Copyright 2026 the Upslope authors (https://github.com/areazus/upslope)
+Upslope's own code is under the PolyForm Noncommercial License 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0. It is not for commercial use, and comes with no warranty.
+Upslope is not affiliated with, endorsed by or supported by iFIT, NordicTrack, YouTube or Google.

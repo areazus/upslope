@@ -1,0 +1,15 @@
+{
+  "id": "seth-low",
+  "title": "Seth Low Park",
+  "osm": "way/100219344",
+  "bbox": [40.6063, -73.9894, 40.6105, -73.9841],
+  "trees": {
+    "url": "https://data.cityofnewyork.us/resource/hn5i-inap.json",
+    "area": "within_box(location, {north}, {west}, {south}, {east})",
+    "keep": {"tpstructure": ["Full"], "tpcondition": ["Excellent", "Good", "Fair", "Poor"]},
+    "point": "location", "species": "genusspecies", "trunk_inches": "dbh",
+    "credit": "Trees: NYC Parks, Forestry Tree Points, via NYC Open Data"
+  },
+  "start": [40.60853, -73.98678],
+  "ground": "usgs-3dep"
+}

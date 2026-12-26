@@ -1,0 +1,3 @@
+The files in this folder are made from OpenStreetMap data, © OpenStreetMap contributors (https://www.openstreetmap.org/copyright).
+They are under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/), not the noncommercial licence of the rest of this repo.
+They also hold tree data from NYC Parks via NYC Open Data and ground heights from the U.S. Geological Survey. See NOTICE.md.

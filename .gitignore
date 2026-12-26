@@ -1,0 +1,11 @@
+private/
+.DS_Store
+__pycache__/
+.kotlin/
+.gradle/
+build/
+local.properties
+*.apk
+*.dll
+*.jks
+*.keystore
