@@ -80,6 +80,7 @@ class MainActivity : Activity() {
     private lateinit var worlds: WorldPicker
     private lateinit var worldButton: View
     private var started = false
+    private var awake = false
     private lateinit var strip: GraphView
     private lateinit var planStrip: PlanView
     private lateinit var stage: FilmView
@@ -115,7 +116,6 @@ class MainActivity : Activity() {
     override fun onCreate(b: Bundle?) {
         super.onCreate(b)
         window.statusBarColor = Color.BLACK
-        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         fun extra(name: String) = intent.getBooleanExtra(name, false)
         Hub.use(if (extra("demo")) Hub.Demo(extra("realtime"), extra("fault"), extra("drop")) else null)
         Store.load(this)
@@ -245,6 +245,8 @@ class MainActivity : Activity() {
         arrange(film)
         showIf(worldButton, !under && film == null)
         this.phase = phase
+        val on = staysOn(phase, l?.rpm)
+        if (on != awake) { awake = on; window.setFlags(if (on) WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON else 0, WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) }
         backdrop.show(ride, l, started && page == Page.RIDE && phase != Phase.DONE)
         showIf(home, page == Page.HOME || page == Page.PROGRAMS)
         showIf(who, page == Page.WHO)

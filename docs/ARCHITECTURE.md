@@ -17,7 +17,7 @@ A tap goes the other way: `Hub.tap`, then the machine, which sends it as one che
 
 | | |
 |---|---|
-| (root) | `MainActivity` puts the screen together and decides what shows. `RideService` keeps a ride going behind other apps. `Hub` holds the one connection and the one ride. The first two can't move or be renamed: the launcher and Android know them by name. |
+| (root) | `MainActivity` puts the screen together and decides what shows. `RideService` keeps a ride going behind other apps. `Hub` holds the one connection and the one ride. `Sleep.kt` decides when the screen stays on and when it wakes; the service keeps the processor awake so the machine can still be heard in the dark. The first two can't move or be renamed: the launcher and Android know them by name. |
 | `ride` | `Ride`: the clock, start, pause and finish, distance and laps. No Android in it. |
 | `machine` | What the rest of the app knows about a machine: the `Machine` interface, `Live` readings, the `Setting`s that can change, and `Equipment`, the facts about one kind of machine. `DemoMachine` makes a ride up. |
 | `transport` | `Transport` carries bytes. `UsbTransport` is the only one. |

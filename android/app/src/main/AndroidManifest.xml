@@ -4,6 +4,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <!-- Only for the video workouts. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- To hear the machine while the screen is dark, and to light it when someone pedals. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
     <!-- For the bar over other apps. -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <!-- Only for the test photo in the hidden menu, for now. -->

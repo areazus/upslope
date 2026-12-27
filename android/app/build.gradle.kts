@@ -9,8 +9,8 @@ android {
         applicationId = "us.areaz.elliptical"
         minSdk = 28
         targetSdk = 28
-        versionCode = 41
-        versionName = "0.20.1"
+        versionCode = 42
+        versionName = "0.21.0"
     }
     lint { disable += "ExpiredTargetSdkVersion" }
     compileOptions {

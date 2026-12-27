@@ -39,6 +39,7 @@ It doesn't work with treadmills, bikes or Bluetooth machines. [docs/ARCHITECTURE
 - **Guided workouts** that set incline and resistance along with a YouTube video. You can change either at any time, and your change stays for the rest of the workout.
 - **Any YouTube video** to ride along to, with the controls beside it.
 - **A slim bar over other apps**, so a ride goes on while you watch something else.
+- **A screen that sleeps.** It stays on during a ride and otherwise goes dark after the time set in Android. Pedalling, or a button on the machine, wakes it.
 - **Riders and history**, kept only on the console: riders with their own rides, and the last seven days.
 - **A careful ending**: finishing a ride walks incline and resistance back one step at a time. A ride left paused for 8 minutes ends by itself.
 
